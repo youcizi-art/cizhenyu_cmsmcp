@@ -24,22 +24,25 @@ SYSTEM_FIELD_NAMES = frozenset(
     }
 )
 
+# 与 cizhenyu_payload MODEL_FIELD_TYPES 对齐（无 file/boolean/date/relation 别名）
 ALLOWED_FIELD_TYPES = frozenset(
     {
         "text",
         "textarea",
         "number",
-        "select",
-        "multi_select",
-        "boolean",
-        "date",
-        "image",
-        "file",
         "richtext",
+        "image",
+        "media",
         "json",
-        "relation",
+        "relation_single",
         "relation_multi",
         "reference",
+        "multi_image",
+        "multi_file",
+        "radio",
+        "select",
+        "multi_select",
+        "checkbox",
     }
 )
 
